@@ -1,0 +1,837 @@
+product_id,product_name,price,brand,storage_gb,camera_mp,refresh_rate_hz,client_a_category,client_b_category,confidence_score,needs_manual_review
+SKU1000,VIVO T1 44W,14499,Vivo,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1001,APPLE IPHONE 11,47199,Apple,128.0,12.0,,Premium Phone,Flagship,0.5,0
+SKU1002,VIVO T1 44W,15999,Vivo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1003,POCO M4 5G,11999,Xiaomi,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1004,REDMI 10,9299,Xiaomi,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1005,POCO M4 5G,11999,Xiaomi,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1006,POCO C31,7499,Xiaomi,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1007,POCO M4 5G,11999,Xiaomi,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1008,REDMI 10,9299,Xiaomi,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1009,VIVO T1 44W,17999,Vivo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1010,VIVO T1 44W,15999,Vivo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1011,INFINIX HOT 20 PLAY,8199,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1012,INFINIX HOT 20 PLAY,8199,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1013,INFINIX HOT 20 PLAY,8199,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1014,REDMI 9I SPORT,7499,Xiaomi,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1015,INFINIX HOT 20 PLAY,8199,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1016,POCO C31,6499,Xiaomi,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1017,POCO C31,7499,Xiaomi,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1018,APPLE IPHONE 11,40999,Apple,64.0,12.0,,Premium Phone,Flagship,0.5,0
+SKU1019,MOTOROLA G52,10999,Motorola,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1020,MOTOROLA G62 5G,16999,Motorola,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1021,REALME C30,6749,Realme,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1022,REALME C30,5749,Realme,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1023,VIVO T1 44W,17999,Vivo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1024,REALME C30,6749,Realme,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1025,REALME C30,6749,Realme,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1026,POCO M4 PRO,11999,Xiaomi,64.0,64.0,,Budget Phone,Value,0.5,0
+SKU1027,MOTOROLA G32,10499,Motorola,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1028,SAMSUNG GALAXY F13,11099,Samsung,64.0,50.0,,Budget Phone,Value,0.6,0
+SKU1029,MOTOROLA G52,12999,Motorola,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1030,MOTOROLA G32,10499,Motorola,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1031,APPLE IPHONE 14,71999,Apple,128.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1032,POCO M4 PRO,12999,Xiaomi,128.0,64.0,,Budget Phone,Value,0.5,0
+SKU1033,SAMSUNG GALAXY F13,12099,Samsung,128.0,50.0,,Budget Phone,Value,0.6,0
+SKU1034,REDMI 10,11499,Xiaomi,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1035,POCO M4 PRO 5G,15499,Xiaomi,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1036,MOTOROLA G31,9499,Motorola,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1037,APPLE IPHONE 14,71999,Apple,128.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1038,SAMSUNG GALAXY F23 5G,15999,Samsung,128.0,50.0,,Mid-Range Phone,Value,0.5,0
+SKU1039,SAMSUNG GALAXY F13,11099,Samsung,64.0,50.0,,Budget Phone,Value,0.6,0
+SKU1040,POCO M4 5G,13999,Xiaomi,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1041,POCO C31,6499,Xiaomi,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1042,INFINIX NOTE 12I,9999,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1043,INFINIX NOTE 12I,9999,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1044,INFINIX HOT 12,8499,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1045,INFINIX HOT 12,8499,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1046,REDMI 10,9299,Xiaomi,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1047,APPLE IPHONE 11,40999,Apple,64.0,12.0,,Premium Phone,Flagship,0.5,0
+SKU1048,SAMSUNG GALAXY F23 5G,15999,Samsung,128.0,50.0,,Mid-Range Phone,Value,0.5,0
+SKU1049,SAMSUNG GALAXY F23 5G,15999,Samsung,128.0,50.0,,Mid-Range Phone,Value,0.5,0
+SKU1050,MOTOROLA G62 5G,16999,Motorola,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1051,MOTOROLA G31,9499,Motorola,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1052,INFINIX SMART 6 HD,5799,Infinix,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1053,INFINIX SMART 6 HD,5799,Infinix,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1054,INFINIX SMART 6 HD,5799,Infinix,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1055,SAMSUNG GALAXY F13,11099,Samsung,64.0,50.0,,Budget Phone,Value,0.6,0
+SKU1056,POCO M4 5G,13999,Xiaomi,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1057,APPLE IPHONE 14,71999,Apple,128.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1058,SAMSUNG GALAXY F13,12099,Samsung,128.0,50.0,,Budget Phone,Value,0.6,0
+SKU1059,MOTOROLA E40,8999,Motorola,64.0,48.0,,Budget Phone,Value,0.5,0
+SKU1060,INFINIX HOT 12,8499,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1061,INFINIX HOT 12,8499,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1062,REDMI 9I SPORT,7499,Xiaomi,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1063,SAMSUNG GALAXY F23 5G,15999,Samsung,128.0,50.0,,Mid-Range Phone,Value,0.5,0
+SKU1064,MOTOROLA E13,7999,Motorola,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1065,REALME C30 - LOCKED WITH AIRTEL PREPAID,5299,Realme,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1066,POCO M4 PRO,11999,Xiaomi,64.0,64.0,,Budget Phone,Value,0.5,0
+SKU1067,MOTOROLA E13,7999,Motorola,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1068,POCO M4 PRO 5G,15999,Xiaomi,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1069,POCO M4 PRO 5G,12999,Xiaomi,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1070,POCO X4 PRO 5G,16499,Xiaomi,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1071,SAMSUNG GALAXY F04,8999,Samsung,64.0,13.0,,Budget Phone,Value,0.6,0
+SKU1072,POCO X4 PRO 5G,16499,Xiaomi,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1073,REALME C30,5749,Realme,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1074,REALME C30,5749,Realme,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1075,SAMSUNG GALAXY F04,8999,Samsung,64.0,13.0,,Budget Phone,Value,0.6,0
+SKU1076,APPLE IPHONE 14,71999,Apple,128.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1077,INFINIX NOTE 12I,9999,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1078,OPPO A17K,9499,Oppo,64.0,8.0,,Budget Phone,Value,0.5,0
+SKU1079,REALME 10 PRO+ 5G,25999,Realme,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1080,REDMI NOTE 10S,12999,Xiaomi,64.0,64.0,,Budget Phone,Value,0.5,0
+SKU1081,POCO X4 PRO 5G,17499,Xiaomi,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1082,MOTOROLA G82 5G,19999,Motorola,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1083,POCO C50,6999,Xiaomi,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1084,MOTOROLA G82 5G,21499,Motorola,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1085,VIVO T1X,12999,Vivo,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1086,VIVO T1X,11999,Vivo,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1087,VIVO T1X,11999,Vivo,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1088,REDMI 10A,8585,Xiaomi,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1089,REDMI NOTE 11 SE,11999,Xiaomi,64.0,64.0,,Budget Phone,Value,0.5,0
+SKU1090,ONEPLUS NORD CE 2 LITE 5G,19985,Oneplus,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1091,REALME C33,8999,Realme,32.0,50.0,,Budget Phone,Value,0.5,0
+SKU1092,REALME C33,8999,Realme,32.0,50.0,,Budget Phone,Value,0.5,0
+SKU1093,REALME C33,8999,Realme,32.0,50.0,,Budget Phone,Value,0.5,0
+SKU1094,GOOGLE PIXEL 6A,29999,Google,128.0,12.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1095,MOTOROLA G31,11999,Motorola,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1096,REALME NARZO 50,11534,Realme,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1097,REALME NARZO 50,11745,Realme,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1098,POCO C50,6999,Xiaomi,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1099,OPPO F19 PRO+ 5G,17990,Oppo,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1100,POCO M4 PRO 5G,12999,Xiaomi,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1101,OPPO K10 5G,16999,Oppo,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1102,VIVO T1X,12999,Vivo,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1103,MOTOROLA G22,9499,Motorola,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1104,INFINIX HOT 20 5G,13499,Infinix,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1105,VIVO T1X,14999,Vivo,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1106,REALME 10 PRO 5G,19999,Realme,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1107,REALME 10 PRO 5G,18999,Realme,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1108,REALME 10 PRO 5G,18999,Realme,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1109,REALME 10 PRO 5G,18999,Realme,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1110,MOTOROLA E13,7999,Motorola,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1111,ONEPLUS NORD CE 2 LITE 5G,19922,Oneplus,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1112,APPLE IPHONE 11,47999,Apple,128.0,12.0,,Premium Phone,Flagship,0.5,0
+SKU1113,REDMI 10A,7673,Xiaomi,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1114,APPLE IPHONE 12,56999,Apple,128.0,12.0,,Premium Phone,Flagship,0.5,0
+SKU1115,REALME C35,11999,Realme,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1116,REALME C30S,6999,Realme,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1117,MOTOROLA G82 5G,20499,Motorola,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1118,REALME C33,9999,Realme,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1119,REDMI 10 PRIME,12999,Xiaomi,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1120,REALME C33,9999,Realme,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1121,REALME C33,9999,Realme,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1122,REDMI 9I,7499,Xiaomi,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1123,POCO M4 PRO,14999,Xiaomi,128.0,64.0,,Budget Phone,Value,0.5,0
+SKU1124,MOTOROLA G22,9699,Motorola,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1125,VIVO T1X,14999,Vivo,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1126,REDMI NOTE 12 PRO 5G,24999,Xiaomi,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1127,REALME C35,11999,Realme,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1128,MOTOROLA G42,10999,Motorola,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1129,POCO M4 PRO 5G,16999,Xiaomi,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1130,POCO C50,6249,Xiaomi,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1131,POCO C50,6249,Xiaomi,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1132,REDMI 9 ACTIV,10499,Xiaomi,128.0,13.0,,Budget Phone,Value,0.5,0
+SKU1133,MOTOROLA E32,8999,Motorola,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1134,SAMSUNG GALAXY M13,11044,Samsung,64.0,50.0,,Budget Phone,Value,0.6,0
+SKU1135,REDMI NOTE 11,12680,Xiaomi,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1136,REDMI NOTE 11,11989,Xiaomi,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1137,GOOGLE PIXEL 6A,29999,Google,128.0,12.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1138,OPPO F21 PRO,20999,Oppo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1139,INFINIX HOT 12 PRO,8999,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1140,SAMSUNG GALAXY F23 5G,14999,Samsung,128.0,50.0,,Budget Phone,Value,0.6,0
+SKU1141,APPLE IPHONE 13,61999,Apple,128.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1142,INFINIX HOT 12 PRO,8999,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1143,APPLE IPHONE 13,61999,Apple,128.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1144,REALME NARZO 50,15499,Realme,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1145,REALME 9I 5G,14999,Realme,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1146,REALME NARZO 50,15499,Realme,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1147,INFINIX NOTE 12 5G,13099,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1148,INFINIX NOTE 12 5G,13099,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1149,OPPO K10 5G,16999,Oppo,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1150,REDMI 9I SPORT,7499,Xiaomi,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1151,ONEPLUS NORD CE 2 LITE 5G,19975,Oneplus,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1152,OPPO F19 PRO+ 5G,17990,Oppo,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1153,SAMSUNG GALAXY A03 CORE,6600,Samsung,32.0,8.0,,Budget Phone,Value,0.6,0
+SKU1154,OPPO A17,12499,Oppo,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1155,REALME C35,12999,Realme,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1156,REALME C35,12999,Realme,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1157,REALME C35,13999,Realme,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1158,VIVO T1 5G,15990,Vivo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1159,REDMI 10,11499,Xiaomi,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1160,INFINIX HOT 20 5G,13499,Infinix,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1161,APPLE IPHONE 13,61999,Apple,128.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1162,REALME C30S,6999,Realme,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1163,POCO M4 PRO,12999,Xiaomi,128.0,64.0,,Budget Phone,Value,0.5,0
+SKU1164,REALME 9I 5G,14999,Realme,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1165,MOTOROLA G62 5G,15999,Motorola,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1166,REALME 10,13999,Realme,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1167,REALME 10,13999,Realme,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1168,REALME 10,16999,Realme,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1169,REDMI A1,6275,Xiaomi,32.0,5.0,,Budget Phone,Value,0.5,0
+SKU1170,MOTOROLA G72,16999,Motorola,128.0,108.0,,Mid-Range Phone,Value,0.4,1
+SKU1171,POCO X5 PRO 5G,24999,Xiaomi,256.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1172,REALME 10 PRO+ 5G,24999,Realme,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1173,SAMSUNG GALAXY F23 5G,14999,Samsung,128.0,50.0,,Budget Phone,Value,0.6,0
+SKU1174,MOTOROLA G82 5G,19999,Motorola,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1175,POCO X5 PRO 5G,24999,Xiaomi,256.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1176,REDMI A1,6489,Xiaomi,32.0,5.0,,Budget Phone,Value,0.5,0
+SKU1177,REALME C31,9299,Realme,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1178,REALME C31,9299,Realme,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1179,POCO M4 PRO 5G,18999,Xiaomi,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1180,OPPO A17,12499,Oppo,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1181,REDMI 9 ACTIV,10499,Xiaomi,128.0,13.0,,Budget Phone,Value,0.5,0
+SKU1182,POCO X5 PRO 5G,24999,Xiaomi,256.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1183,OPPO RENO8T 5G,29999,Oppo,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1184,OPPO F19,14990,Oppo,128.0,48.0,,Budget Phone,Value,0.5,0
+SKU1185,POCO X4 PRO 5G,17499,Xiaomi,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1186,REDMI NOTE 11,14495,Xiaomi,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1187,VIVO Y16,12380,Vivo,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1188,REALME 9I 5G,14999,Realme,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1189,SAMSUNG GALAXY M33 5G,16771,Samsung,128.0,50.0,,Mid-Range Phone,Value,0.5,0
+SKU1190,SAMSUNG GALAXY F13,12099,Samsung,128.0,50.0,,Budget Phone,Value,0.6,0
+SKU1191,INFINIX HOT 12 PRO,11999,Infinix,128.0,,,Budget Phone,Value,0.5,0
+SKU1192,SAMSUNG GALAXY A14 5G,16499,Samsung,64.0,50.0,,Mid-Range Phone,Value,0.5,0
+SKU1193,REDMI 10A,8751,Xiaomi,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1194,REDMI 10A,7999,Xiaomi,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1195,POCO X5 PRO 5G,22999,Xiaomi,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1196,MOTOROLA G62 5G,15999,Motorola,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1197,SAMSUNG GALAXY F23 5G,15990,Samsung,128.0,50.0,,Mid-Range Phone,Value,0.5,0
+SKU1198,MOTOROLA G42,10999,Motorola,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1199,POCO M4 PRO 5G,18999,Xiaomi,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1200,REALME C31,9999,Realme,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1201,REALME C31,9999,Realme,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1202,VIVO Y01,7999,Vivo,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1203,VIVO Y21,12630,Vivo,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1204,SAMSUNG GALAXY F23 5G,14999,Samsung,128.0,50.0,,Budget Phone,Value,0.6,0
+SKU1205,POCO X4 PRO 5G,16499,Xiaomi,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1206,REDMI 10 PRIME,12999,Xiaomi,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1207,INFINIX HOT 20 5G,13499,Infinix,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1208,VIVO Y02,8999,Vivo,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1209,POCO M4 5G,13999,Xiaomi,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1210,VIVO Y16,9999,Vivo,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1211,REALME C35,13999,Realme,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1212,REDMI NOTE 12 PRO 5G,27999,Xiaomi,256.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1213,VIVO T1 5G,19990,Vivo,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1214,VIVO T1 5G,19990,Vivo,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1215,REDMI NOTE 12 PRO 5G,27999,Xiaomi,256.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1216,INFINIX NOTE 12 PRO 5G,16999,Infinix,128.0,108.0,,Mid-Range Phone,Value,0.4,1
+SKU1217,MOTOROLA EDGE 30,22999,Motorola,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1218,NOTHING PHONE,35999,Nothing,,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1219,INFINIX NOTE 12 PRO 5G,16999,Infinix,128.0,108.0,,Mid-Range Phone,Value,0.4,1
+SKU1220,POCO X4 PRO 5G,15499,Xiaomi,64.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1221,REDMI NOTE 12 PRO 5G,24999,Xiaomi,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1222,INFINIX SMART 6,6999,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1223,SAMSUNG GALAXY M13 5G,12639,Samsung,64.0,50.0,,Budget Phone,Value,0.6,0
+SKU1224,OPPO K10,13990,Oppo,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1225,VIVO T1 PRO 5G,23999,Vivo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1226,REALME C11 2021,7499,Realme,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1227,REALME C11 2021,7499,Realme,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1228,INFINIX HOT 12 PRO,8999,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1229,MOTOROLA EDGE 20 5G,20999,Motorola,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1230,MOTOROLA E32,8999,Motorola,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1231,INFINIX HOT 12 PRO,8999,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1232,INFINIX HOT 12 PRO,11999,Infinix,128.0,,,Budget Phone,Value,0.5,0
+SKU1233,VIVO Y35,18499,Vivo,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1234,REALME 10 PRO+ 5G,24999,Realme,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1235,REALME 10 PRO+ 5G,24999,Realme,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1236,REALME 10 PRO+ 5G,25999,Realme,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1237,SAMSUNG GALAXY S21 FE 5G,34999,Samsung,128.0,12.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1238,APPLE IPHONE 14,71999,Apple,,12.0,,Premium Phone,Flagship,0.6,0
+SKU1239,INFINIX ZERO 5G 2023,17999,Infinix,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1240,I KALL Z19PRO,8299,I Kall,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1241,REDMI NOTE 12 PRO 5G,24999,Xiaomi,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1242,INFINIX ZERO 5G 2023,17999,Infinix,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1243,REALME C30 - LOCKED WITH AIRTEL PREPAID,6299,Realme,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1244,REDMI NOTE 12 PRO 5G,27999,Xiaomi,256.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1245,APPLE IPHONE 14 PLUS,80999,Apple,128.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1246,SAMSUNG GALAXY A14 5G,16499,Samsung,64.0,50.0,,Mid-Range Phone,Value,0.5,0
+SKU1247,APPLE IPHONE 14 PLUS,80999,Apple,128.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1248,OPPO RENO8T 5G,29999,Oppo,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1249,MOTOROLA EDGE 30,24999,Motorola,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1250,MOTOROLA E13,6999,Motorola,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1251,APPLE IPHONE 14 PLUS,80999,Apple,128.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1252,INFINIX HOT 20 5G,11499,Infinix,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1253,REDMI 10A,7478,Xiaomi,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1254,VIVO Y15S,9499,Vivo,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1255,VIVO Y16,10999,Vivo,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1256,VIVO Y16,12499,Vivo,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1257,APPLE IPHONE 14,81999,Apple,256.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1258,INFINIX SMART 6,6999,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1259,INFINIX SMART 6,6999,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1260,INFINIX SMART 6,6999,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1261,ONEPLUS NORD CE 2 LITE 5G,19998,Oneplus,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1262,ONEPLUS NORD CE 2 LITE 5G,21999,Oneplus,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1263,POCO X4 PRO 5G,17499,Xiaomi,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1264,MOTOROLA EDGE 30,22999,Motorola,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1265,REDMI NOTE 11,14699,Xiaomi,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1266,IQOO Z6 44W,16239,Iqoo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1267,INFINIX HOT 12 PRO,11999,Infinix,128.0,,,Budget Phone,Value,0.5,0
+SKU1268,MICROMAX IN 2C,5999,Micromax,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1269,OPPO F19,14990,Oppo,128.0,48.0,,Budget Phone,Value,0.5,0
+SKU1270,SAMSUNG GALAXY M33 5G,18634,Samsung,128.0,50.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1271,MOTOROLA E13,6999,Motorola,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1272,INFINIX NOTE 12 PRO,14999,Infinix,256.0,108.0,,Budget Phone,Value,0.5,0
+SKU1273,INFINIX NOTE 12 PRO,14999,Infinix,256.0,108.0,,Budget Phone,Value,0.5,0
+SKU1274,SAMSUNG GALAXY A03,8149,Samsung,32.0,48.0,,Budget Phone,Value,0.6,0
+SKU1275,REALME 9I 5G,16999,Realme,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1276,OPPO K10,13990,Oppo,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1277,REDMI 10A SPORT,10989,Xiaomi,128.0,13.0,,Budget Phone,Value,0.5,0
+SKU1278,SAMSUNG GALAXY S21 FE 5G,34999,Samsung,128.0,12.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1279,POCO X5 PRO 5G,22999,Xiaomi,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1280,ITEL VISION3,5899,Itel,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1281,REALME NARZO 50A PRIME,10977,Realme,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1282,OPPO A77S,17999,Oppo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1283,MOTOROLA E13,6999,Motorola,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1284,INFINIX NOTE 12,10999,Infinix,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1285,INFINIX NOTE 12,10999,Infinix,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1286,VIVO T1 5G,16990,Vivo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1287,VIVO T1 5G,15990,Vivo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1288,VIVO T1 5G,16990,Vivo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1289,TECNO POVA 3,10869,Tecno,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1290,TECNO POVA 3,12490,Tecno,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1291,REALME C11 2021,8999,Realme,64.0,8.0,,Budget Phone,Value,0.5,0
+SKU1292,REALME C11 2021,8999,Realme,64.0,8.0,,Budget Phone,Value,0.5,0
+SKU1293,INFINIX SMART 6 PLUS,8299,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1294,REDMI NOTE 10 PRO,17999,Xiaomi,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1295,APPLE IPHONE 14,81999,Apple,256.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1296,SAMSUNG GALAXY S21 FE 5G,34999,Samsung,128.0,12.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1297,REALME C30S,8499,Realme,64.0,8.0,,Budget Phone,Value,0.5,0
+SKU1298,REALME C30S,8499,Realme,64.0,8.0,,Budget Phone,Value,0.5,0
+SKU1299,SAMSUNG GALAXY M04,8966,Samsung,64.0,13.0,,Budget Phone,Value,0.6,0
+SKU1300,INFINIX HOT 20 5G,11499,Infinix,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1301,SAMSUNG GALAXY A23 5G,22999,Samsung,128.0,50.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1302,IQOO Z6 44W,15824,Iqoo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1303,REDMI NOTE 11,11999,Xiaomi,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1304,ONEPLUS NORD CE 2 LITE 5G,19980,Oneplus,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1305,REALME C21,9499,Realme,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1306,REALME C21,10499,Realme,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1307,REDMI NOTE 11S,15900,Xiaomi,128.0,108.0,,Mid-Range Phone,Value,0.4,1
+SKU1308,APPLE IPHONE 14,81999,Apple,256.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1309,ITEL VISION3,5899,Itel,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1310,INFINIX ZERO 20,15999,Infinix,128.0,108.0,,Mid-Range Phone,Value,0.4,1
+SKU1311,INFINIX ZERO 20,15999,Infinix,128.0,108.0,,Mid-Range Phone,Value,0.4,1
+SKU1312,VIVO Y01,7999,Vivo,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1313,OPPO A77S,17999,Oppo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1314,IQOO Z6 LITE 5G,13976,Iqoo,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1315,ONEPLUS NORD CE 2 LITE 5G,19888,Oneplus,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1316,VIVO Y33S,15999,Vivo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1317,REDMI 11 PRIME 5G,13525,Xiaomi,64.0,5.0,,Budget Phone,Value,0.5,0
+SKU1318,VIVO Y35,18499,Vivo,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1319,REDMI 11 PRIME 5G,16990,Xiaomi,128.0,5.0,,Mid-Range Phone,Value,0.4,1
+SKU1320,INFINIX HOT 12 PLAY,8999,Infinix,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1321,INFINIX HOT 12 PLAY,8999,Infinix,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1322,INFINIX HOT 12 PLAY,8999,Infinix,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1323,VIVO Y75,19990,Vivo,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1324,NOTHING PHONE,28499,Nothing,,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1325,NOTHING PHONE,35999,Nothing,,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1326,NOTHING PHONE,27999,Nothing,,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1327,REDMI NOTE 12 PRO 5G,26999,Xiaomi,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1328,NOTHING PHONE,26999,Nothing,,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1329,APPLE IPHONE 14 PLUS,90999,Apple,,12.0,,Premium Phone,Flagship,0.6,0
+SKU1330,SAMSUNG GALAXY M32 PRIME EDITION,12890,Samsung,64.0,64.0,,Budget Phone,Value,0.6,0
+SKU1331,REDMI NOTE 12 PRO+ 5G,32999,Xiaomi,256.0,200.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1332,VIVO Y100 5G,24999,Vivo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1333,VIVO Y100 5G,24999,Vivo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1334,VIVO Y100 5G,24999,Vivo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1335,INFINIX SMART 6 PLUS,8299,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1336,REDMI NOTE 11,12263,Xiaomi,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1337,MICROMAX IN 2C,5999,Micromax,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1338,INFINIX ZERO 20,15999,Infinix,128.0,108.0,,Mid-Range Phone,Value,0.4,1
+SKU1339,REDMI NOTE 12 5G,17290,Xiaomi,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1340,REDMI NOTE 12 PRO 5G,26999,Xiaomi,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1341,REDMI 10 POWER,12639,Xiaomi,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1342,REDMI NOTE 12 PRO+ 5G,29999,Xiaomi,256.0,200.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1343,SAMSUNG GALAXY M33 5G,16964,Samsung,128.0,50.0,,Mid-Range Phone,Value,0.5,0
+SKU1344,OPPO F19S,15990,Oppo,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1345,MOTOROLA G60,15999,Motorola,128.0,108.0,,Mid-Range Phone,Value,0.4,1
+SKU1346,SAMSUNG GALAXY M33 5G,16965,Samsung,128.0,50.0,,Mid-Range Phone,Value,0.5,0
+SKU1347,REALME 10,16999,Realme,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1348,VIVO T1 PRO 5G,24999,Vivo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1349,REDMI 9A SPORT,7284,Xiaomi,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1350,REDMI 9A SPORT,7095,Xiaomi,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1351,REDMI 9A SPORT,7189,Xiaomi,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1352,TECNO SPARK 9,9990,Tecno,128.0,13.0,,Budget Phone,Value,0.5,0
+SKU1353,POCO M5,11499,Xiaomi,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1354,TECNO CAMON 19,13977,Tecno,128.0,64.0,,Budget Phone,Value,0.5,0
+SKU1355,INFINIX HOT 12 PLAY,8999,Infinix,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1356,SAMSUNG GALAXY M32 PRIME EDITION,15700,Samsung,128.0,64.0,,Mid-Range Phone,Value,0.5,0
+SKU1357,INFINIX ZERO 5G 2023 TURBO,19999,Infinix,256.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1358,VIVO Y02,8999,Vivo,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1359,INFINIX NOTE 12,12499,Infinix,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1360,APPLE IPHONE 12,51999,Apple,64.0,12.0,,Premium Phone,Flagship,0.5,0
+SKU1361,MOTOROLA EDGE 30 FUSION,39999,Motorola,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1362,POCO M4 PRO,17999,Xiaomi,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1363,SAMSUNG GALAXY A14 5G,16499,Samsung,64.0,50.0,,Mid-Range Phone,Value,0.5,0
+SKU1364,SAMSUNG GALAXY F22,11499,Samsung,64.0,48.0,,Budget Phone,Value,0.6,0
+SKU1365,REALME NARZO 50A PRIME,11500,Realme,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1366,MOTOROLA G31,11999,Motorola,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1367,REALME C20,7499,Realme,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1368,SAMSUNG GALAXY A23 5G,24999,Samsung,128.0,50.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1369,MOTOROLA E40,8999,Motorola,64.0,48.0,,Budget Phone,Value,0.5,0
+SKU1370,TECNO POP 6 PRO,6799,Tecno,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1371,SAMSUNG GALAXY A03 CORE,6700,Samsung,32.0,8.0,,Budget Phone,Value,0.6,0
+SKU1372,GOOGLE PIXEL 7,57099,Google,128.0,50.0,,Premium Phone,Mid-Range,0.4,1
+SKU1373,GOOGLE PIXEL 7,57099,Google,128.0,50.0,,Premium Phone,Mid-Range,0.4,1
+SKU1374,APPLE IPHONE 14 PLUS,80999,Apple,,12.0,,Premium Phone,Flagship,0.6,0
+SKU1375,POCO M5,12999,Xiaomi,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1376,REALME 9 PRO 5G,18999,Realme,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1377,APPLE IPHONE 11,47999,Apple,128.0,12.0,,Premium Phone,Flagship,0.5,0
+SKU1378,REALME 9I 5G,16999,Realme,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1379,IQOO Z6 LITE 5G,16390,Iqoo,,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1380,TECNO POP 5 LTE,6464,Tecno,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1381,APPLE IPHONE 12,51999,Apple,64.0,12.0,,Premium Phone,Flagship,0.5,0
+SKU1382,MOTOROLA EDGE 30,24999,Motorola,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1383,SAMSUNG GALAXY A23 5G,22999,Samsung,128.0,50.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1384,VIVO Y33T,16790,Vivo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1385,REALME NARZO 50I,6870,Realme,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1386,NOKIA G11 PLUS,9499,Nokia,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1387,POCO M5,12999,Xiaomi,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1388,REDMI 9 ACTIV,9094,Xiaomi,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1389,VIVO Y56 5G,19999,Vivo,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1390,VIVO Y56 5G,19999,Vivo,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1391,OPPO F21S PRO 5G,25490,Oppo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1392,REALME 9,16999,Realme,128.0,108.0,,Mid-Range Phone,Value,0.4,1
+SKU1393,REALME 9,17999,Realme,128.0,108.0,,Mid-Range Phone,Value,0.4,1
+SKU1394,REALME 9,16999,Realme,128.0,108.0,,Mid-Range Phone,Value,0.4,1
+SKU1395,APPLE IPHONE 14 PLUS,90999,Apple,256.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1396,APPLE IPHONE 14 PLUS,90999,Apple,256.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1397,IQOO NEO 6 5G,30300,Iqoo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1398,VIVO Y22,14499,Vivo,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1399,VIVO Y22,16499,Vivo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1400,REALME C20,7499,Realme,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1401,REDMI K50I 5G,23290,Xiaomi,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1402,REDMI NOTE 12 PRO+ 5G,29999,Xiaomi,256.0,200.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1403,MOTOROLA G40 FUSION,14499,Motorola,64.0,64.0,,Budget Phone,Value,0.5,0
+SKU1404,VIVO Y21,12628,Vivo,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1405,SAMSUNG GALAXY M32 PRIME EDITION,11570,Samsung,64.0,64.0,,Budget Phone,Value,0.6,0
+SKU1406,REALME 9I 5G,16999,Realme,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1407,INFINIX SMART 6 PLUS,8299,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1408,REALME 9,17999,Realme,128.0,108.0,,Mid-Range Phone,Value,0.4,1
+SKU1409,TECNO POP 5 LTE,7299,Tecno,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1410,POCO C3,9999,Xiaomi,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1411,IQOO Z6 LITE 5G,14180,Iqoo,,50.0,,Budget Phone,Value,0.5,0
+SKU1412,SAMSUNG GALAXY A14 5G,18999,Samsung,128.0,50.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1413,TECNO CAMON 19,13999,Tecno,128.0,64.0,,Budget Phone,Value,0.5,0
+SKU1414,REALME NARZO 50I,6880,Realme,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1415,VIVO T1 PRO 5G,23999,Vivo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1416,ITEL VISION 3,6933,Itel,64.0,8.0,,Budget Phone,Value,0.5,0
+SKU1417,ITEL VISION 3,6777,Itel,64.0,8.0,,Budget Phone,Value,0.5,0
+SKU1418,REALME 9 PRO 5G,18999,Realme,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1419,APPLE IPHONE 14 PLUS,90999,Apple,256.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1420,SAMSUNG GALAXY S23 5G,79999,Samsung,256.0,50.0,,Premium Phone,Flagship,0.6,0
+SKU1421,REALME 9 PRO 5G,20999,Realme,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1422,REALME 9 PRO 5G,18999,Realme,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1423,INFINIX HOT 11,9999,Infinix,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1424,POCO F4 5G,25999,Xiaomi,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1425,REDMI NOTE 11,14699,Xiaomi,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1426,APPLE IPHONE 13,71999,Apple,256.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1427,REDMI NOTE 12 PRO+ 5G,32999,Xiaomi,256.0,200.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1428,SAMSUNG GALAXY M13,11244,Samsung,64.0,50.0,,Budget Phone,Value,0.6,0
+SKU1429,REDMI NOTE 12 PRO 5G,26999,Xiaomi,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1430,VIVO Y21T,15499,Vivo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1431,REALME 9,17999,Realme,128.0,108.0,,Mid-Range Phone,Value,0.4,1
+SKU1432,REDMI NOTE 10T 5G,14999,Xiaomi,128.0,48.0,,Budget Phone,Value,0.5,0
+SKU1433,REDMI 9 ACTIV,8999,Xiaomi,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1434,IQOO Z6 44W,14535,Iqoo,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1435,SAMSUNG GALAXY Z FLIP3 5G,69999,Samsung,128.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1436,MOTOROLA G51 5G,12999,Motorola,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1437,OPPO A76,16490,Oppo,128.0,13.0,,Mid-Range Phone,Value,0.4,1
+SKU1438,POCO F4 5G,29999,Xiaomi,256.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1439,POCO X4 PRO 5G,15499,Xiaomi,64.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1440,REALME C21,9499,Realme,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1441,REDMI NOTE 12 PRO+ 5G,32999,Xiaomi,256.0,200.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1442,APPLE IPHONE 13,71999,Apple,256.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1443,REALME NARZO 50 PRO 5G,21890,Realme,128.0,48.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1444,VIVO Y33S,18990,Vivo,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1445,XIAOMI 11LITE NE,24999,Xiaomi,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1446,ITEL A23S,4699,Itel,32.0,2.0,,Budget Phone,Value,0.5,0
+SKU1447,POCO M4 PRO 5G,16999,Xiaomi,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1448,INFINIX HOT 11S,11999,Infinix,128.0,,,Budget Phone,Value,0.5,0
+SKU1449,INFINIX HOT 11S,11999,Infinix,128.0,,,Budget Phone,Value,0.5,0
+SKU1450,REDMI GO,5999,Xiaomi,16.0,8.0,,Budget Phone,Value,0.5,0
+SKU1451,SAMSUNG GALAXY A52,25490,Samsung,128.0,64.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1452,REDMI NOTE 9,13499,Xiaomi,128.0,48.0,,Budget Phone,Value,0.5,0
+SKU1453,APPLE IPHONE 11,41999,Apple,64.0,12.0,,Premium Phone,Flagship,0.5,0
+SKU1454,REDMI 7A,6999,Xiaomi,32.0,12.0,,Budget Phone,Value,0.5,0
+SKU1455,REALME GT 2,34999,Realme,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1456,REALME GT 2,34999,Realme,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1457,OPPO A76,16490,Oppo,128.0,13.0,,Mid-Range Phone,Value,0.4,1
+SKU1458,SAMSUNG GALAXY S22 5G,52149,Samsung,128.0,50.0,,Premium Phone,Flagship,0.5,0
+SKU1459,OPPO A12,9990,Oppo,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1460,SAMSUNG GALAXY M32 PRIME EDITION,12899,Samsung,64.0,64.0,,Budget Phone,Value,0.6,0
+SKU1461,OPPO A55,13499,Oppo,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1462,OPPO A55,15199,Oppo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1463,SAMSUNG GALAXY A13,17499,Samsung,128.0,50.0,,Mid-Range Phone,Value,0.5,0
+SKU1464,REALME 8I,15999,Realme,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1465,REALME 8I,13999,Realme,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1466,APPLE IPHONE 13,87999,Apple,512.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1467,APPLE IPHONE 12,51999,Apple,64.0,12.0,,Premium Phone,Flagship,0.5,0
+SKU1468,REDMI NOTE 11 PRO PLUS 5G,21900,Xiaomi,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1469,OPPO A15S,12910,Oppo,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1470,MI 11 LITE,20990,Xiaomi,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1471,VIVO V23E 5G,24999,Vivo,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1472,TECNO SPARK 8,9449,Tecno,64.0,16.0,,Budget Phone,Value,0.5,0
+SKU1473,SAMSUNG GALAXY A23 5G,22999,Samsung,128.0,50.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1474,SAMSUNG GALAXY A73 5G,41999,Samsung,128.0,108.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1475,MOTOROLA G40 FUSION,16499,Motorola,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1476,POCO M5,12999,Xiaomi,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1477,MOTOROLA EDGE 30 FUSION,39999,Motorola,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1478,SAMSUNG GALAXY A14 5G,20999,Samsung,128.0,50.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1479,SAMSUNG GALAXY A04E,9999,Samsung,64.0,13.0,,Budget Phone,Value,0.6,0
+SKU1480,VIVO V21 5G,23990,Vivo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1481,IQOO Z6 44W,14394,Iqoo,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1482,VIVO Y53S,15490,Vivo,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1483,OPPO F21S PRO,21890,Oppo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1484,ITEL VISION 3,6911,Itel,64.0,8.0,,Budget Phone,Value,0.5,0
+SKU1485,REALME NARZO 50 5G,15990,Realme,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1486,REALME 9 5G,15999,Realme,64.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1487,REALME 9 5G,17499,Realme,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1488,ITEL A23S,4699,Itel,32.0,2.0,,Budget Phone,Value,0.5,0
+SKU1489,REALME 9 5G,15999,Realme,64.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1490,SAMSUNG GALAXY A53,33499,Samsung,128.0,64.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1491,REALME 8,17999,Realme,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1492,REALME 8,16999,Realme,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1493,REALME C21Y,9499,Realme,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1494,REALME C21Y,9499,Realme,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1495,ITEL VISION3,5850,Itel,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1496,SAMSUNG GALAXY A23,18499,Samsung,128.0,50.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1497,INFINIX SMART 5A,7199,Infinix,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1498,NOKIA C01 PLUS,5699,Nokia,32.0,5.0,,Budget Phone,Value,0.5,0
+SKU1499,SAMSUNG GALAXY A52,25990,Samsung,128.0,64.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1500,SAMSUNG GALAXY M33 5G,18757,Samsung,128.0,50.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1501,REALME C25_Y,10999,Realme,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1502,REALME 9 PRO 5G,20999,Realme,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1503,SAMSUNG GALAXY F22,13499,Samsung,128.0,48.0,,Budget Phone,Value,0.6,0
+SKU1504,ONEPLUS 10R 5G,39999,Oneplus,256.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1505,ITEL A49,5699,Itel,32.0,5.0,,Budget Phone,Value,0.5,0
+SKU1506,ITEL A49,5699,Itel,32.0,5.0,,Budget Phone,Value,0.5,0
+SKU1507,TECNO POVA 3,10890,Tecno,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1508,APPLE IPHONE 14,81999,Apple,,12.0,,Premium Phone,Flagship,0.6,0
+SKU1509,SAMSUNG GALAXY A14 5G,20999,Samsung,128.0,50.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1510,REDMI NOTE 11 SE,11999,Xiaomi,64.0,64.0,,Budget Phone,Value,0.5,0
+SKU1511,REDMI NOTE 11T 5G,17990,Xiaomi,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1512,IQOO Z6 PRO 5G,23800,Iqoo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1513,REDMI NOTE 11T 5G,18700,Xiaomi,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1514,IQOO Z6 PRO 5G,24599,Iqoo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1515,REALME 9 5G SE,22999,Realme,128.0,48.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1516,REALME 9 5G SE,19999,Realme,128.0,48.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1517,INFINIX HOT 11S,10999,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1518,TECNO SPARK 8C,8888,Tecno,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1519,REALME GT 2,38999,Realme,256.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1520,APPLE IPHONE 14 PRO,152999,Apple,512.0,48.0,,Premium Phone,Flagship,0.6,0
+SKU1521,TECNO SPARK 8C,7899,Tecno,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1522,SAMSUNG GALAXY F42 5G,20999,Samsung,128.0,64.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1523,OPPO A12,10990,Oppo,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1524,SAMSUNG GALAXY A53,33499,Samsung,128.0,64.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1525,SAMSUNG GALAXY S22 5G,52499,Samsung,128.0,50.0,,Premium Phone,Flagship,0.5,0
+SKU1526,OPPO A15S,11990,Oppo,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1527,SAMSUNG GALAXY A23,19999,Samsung,128.0,50.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1528,I KALL Z5,4699,I Kall,16.0,8.0,,Budget Phone,Value,0.5,0
+SKU1529,MOTOROLA G60,15999,Motorola,128.0,108.0,,Mid-Range Phone,Value,0.4,1
+SKU1530,SAMSUNG GALAXY A13,14999,Samsung,64.0,50.0,,Budget Phone,Value,0.6,0
+SKU1531,REALME NARZO 50I,8999,Realme,64.0,8.0,,Budget Phone,Value,0.5,0
+SKU1532,REDMI A1+,8499,Xiaomi,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1533,POCO F3 GT 5G,32999,Xiaomi,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1534,MOTOROLA EDGE 30 ULTRA,54999,Motorola,128.0,200.0,,Premium Phone,Mid-Range,0.4,1
+SKU1535,APPLE IPHONE 14 PLUS,110999,Apple,512.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1536,OPPO A77,15499,Oppo,64.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1537,SAMSUNG GALAXY A04E,9999,Samsung,64.0,13.0,,Budget Phone,Value,0.6,0
+SKU1538,APPLE IPHONE 14 PRO,122999,Apple,128.0,48.0,,Premium Phone,Flagship,0.6,0
+SKU1539,SAMSUNG GALAXY A03 CORE,7999,Samsung,32.0,8.0,,Budget Phone,Value,0.6,0
+SKU1540,NOKIA C01 PLUS,5199,Nokia,16.0,5.0,,Budget Phone,Value,0.5,0
+SKU1541,ITEL VISION1,6999,Itel,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1542,REALME GT NEO 3,42999,Realme,,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1543,SAMSUNG GALAXY A04E,11499,Samsung,128.0,13.0,,Budget Phone,Value,0.6,0
+SKU1544,REALME NARZO 30,15499,Realme,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1545,REDMI 9 ACTIV,9149,Xiaomi,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1546,REALME 9 5G SE,19999,Realme,128.0,48.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1547,LAVA BLAZE PRO,10260,Lava,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1548,TECNO SPARK GO 2022,6990,Tecno,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1549,TECNO SPARK GO 2022,6865,Tecno,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1550,REDMI 9I,7499,Xiaomi,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1551,SAMSUNG GALAXY A14 5G,20999,Samsung,128.0,50.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1552,SAMSUNG GALAXY A03 CORE,6569,Samsung,32.0,8.0,,Budget Phone,Value,0.6,0
+SKU1553,TECNO SPARK 9,8749,Tecno,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1554,REALME C21Y,10499,Realme,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1555,IQOO NEO 6 5G,29990,Iqoo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1556,APPLE IPHONE 14 PRO MAX,127999,Apple,128.0,48.0,,Premium Phone,Flagship,0.6,0
+SKU1557,SAMSUNG GALAXY F22,11499,Samsung,64.0,48.0,,Budget Phone,Value,0.6,0
+SKU1558,REALME 8,16999,Realme,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1559,REDMI A1+,7499,Xiaomi,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1560,ITEL A27,5299,Itel,32.0,2.0,,Budget Phone,Value,0.5,0
+SKU1561,REDMI NOTE 10S,16499,Xiaomi,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1562,OPPO A16,12990,Oppo,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1563,LAVA Z2 MAX,7799,Lava,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1564,REALME NARZO 50 5G,14535,Realme,64.0,48.0,,Budget Phone,Value,0.5,0
+SKU1565,APPLE IPHONE 14 PRO,122999,Apple,128.0,48.0,,Premium Phone,Flagship,0.6,0
+SKU1566,SAMSUNG GALAXY A13,14999,Samsung,64.0,50.0,,Budget Phone,Value,0.6,0
+SKU1567,REDMI NOTE 11 PRO PLUS 5G,20995,Xiaomi,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1568,VIVO Y21A,13489,Vivo,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1569,REDMI NOTE 10S,16499,Xiaomi,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1570,REALME NARZO 50 5G,17899,Realme,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1571,OPPO A16,12990,Oppo,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1572,SAMSUNG GALAXY A13,15999,Samsung,128.0,50.0,,Mid-Range Phone,Value,0.5,0
+SKU1573,REDMI 9A SPORT,7285,Xiaomi,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1574,REALME 9 PRO+ 5G,26999,Realme,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1575,REALME 9 PRO+ 5G,28999,Realme,256.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1576,INFINIX NOTE 12 TURBO,14999,Infinix,128.0,,,Budget Phone,Value,0.5,0
+SKU1577,OPPO A57,13999,Oppo,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1578,SAMSUNG GALAXY M53 5G,23680,Samsung,128.0,108.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1579,REDMI 11 PRIME,13690,Xiaomi,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1580,IQOO Z6 LITE 5G,16994,Iqoo,,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1581,MOTOROLA G30,10999,Motorola,64.0,64.0,,Budget Phone,Value,0.5,0
+SKU1582,XIAOMI 12 PRO 5G,51999,Xiaomi,256.0,50.0,,Premium Phone,Mid-Range,0.4,1
+SKU1583,REALME 8 5G,16499,Realme,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1584,SAMSUNG GALAXY A53,33499,Samsung,128.0,64.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1585,OPPO F21 PRO,21999,Oppo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1586,SAMSUNG GALAXY M04,10489,Samsung,128.0,13.0,,Budget Phone,Value,0.6,0
+SKU1587,REALME NARZO 30,13499,Realme,64.0,48.0,,Budget Phone,Value,0.5,0
+SKU1588,REALME 8I,13999,Realme,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1589,IQOO Z6 5G,17489,Iqoo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1590,SAMSUNG GALAXY M11,9450,Samsung,32.0,13.0,,Budget Phone,Value,0.6,0
+SKU1591,REDMI 9A,7746,Xiaomi,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1592,LAVA Z2,7999,Lava,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1593,SAMSUNG GALAXY A03 CORE,6769,Samsung,32.0,8.0,,Budget Phone,Value,0.6,0
+SKU1594,REDMI NOTE 10 PRO MAX,19999,Xiaomi,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1595,POCO M5,11499,Xiaomi,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1596,VIVO V21 5G,27990,Vivo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1597,REALME C25_Y,11999,Realme,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1598,NOKIA C01 PLUS,5199,Nokia,16.0,5.0,,Budget Phone,Value,0.5,0
+SKU1599,REDMI NOTE 12 5G,17692,Xiaomi,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1600,TECNO SPARK 8C,8199,Tecno,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1601,SAMSUNG GALAXY M32 PRIME EDITION,12700,Samsung,64.0,64.0,,Budget Phone,Value,0.6,0
+SKU1602,SAMSUNG GALAXY A04S,13499,Samsung,64.0,50.0,,Budget Phone,Value,0.6,0
+SKU1603,TECNO SPARK 8T,9499,Tecno,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1604,APPLE IPHONE 14 PRO MAX,127999,Apple,128.0,48.0,,Premium Phone,Flagship,0.6,0
+SKU1605,REALME NARZO 30 PRO 5G,19999,Realme,128.0,48.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1606,REALME NARZO 50 5G,14774,Realme,64.0,48.0,,Budget Phone,Value,0.5,0
+SKU1607,REDMI NOTE 11 PRO,18300,Xiaomi,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1608,SAMSUNG GALAXY S22 5G,57890,Samsung,256.0,50.0,,Premium Phone,Flagship,0.5,0
+SKU1609,XIAOMI 11LITE NE,20990,Xiaomi,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1610,REALME GT 2,34999,Realme,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1611,OPPO A16E,9990,Oppo,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1612,APPLE IPHONE 14 PRO MAX,127999,Apple,128.0,48.0,,Premium Phone,Flagship,0.6,0
+SKU1613,VIVO V23 PRO 5G,38990,Vivo,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1614,REDMI A1+,7499,Xiaomi,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1615,REALME C15,12999,Realme,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1616,SAMSUNG GALAXY F22,13499,Samsung,128.0,48.0,,Budget Phone,Value,0.6,0
+SKU1617,VIVO V25 5G,27999,Vivo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1618,IQOO Z6 LITE 5G,14399,Iqoo,,50.0,,Budget Phone,Value,0.5,0
+SKU1619,OPPO A57,13999,Oppo,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1620,MOTOROLA E7 POWER,8999,Motorola,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1621,VIVO Y21G,12895,Vivo,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1622,VIVO Y33T,17099,Vivo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1623,SAMSUNG GALAXY A03,8699,Samsung,32.0,48.0,,Budget Phone,Value,0.6,0
+SKU1624,TECNO POP 5 PRO,7299,Tecno,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1625,SAMSUNG GALAXY A33,27989,Samsung,128.0,48.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1626,REALME 9 5G SE,22999,Realme,128.0,48.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1627,SAMSUNG GALAXY M13,10980,Samsung,64.0,50.0,,Budget Phone,Value,0.6,0
+SKU1628,MOTOROLA G40 FUSION,16499,Motorola,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1629,OPPO A54,15990,Oppo,128.0,13.0,,Mid-Range Phone,Value,0.4,1
+SKU1630,OPPO A54,15990,Oppo,128.0,13.0,,Mid-Range Phone,Value,0.4,1
+SKU1631,APPLE IPHONE 11,42999,Apple,64.0,12.0,,Premium Phone,Flagship,0.5,0
+SKU1632,APPLE IPHONE 12,51999,Apple,64.0,12.0,,Premium Phone,Flagship,0.5,0
+SKU1633,MOTO G71 5G,16999,Motorola,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1634,REDMI NOTE 10S,16499,Xiaomi,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1635,SAMSUNG GALAXY A73 5G,41999,Samsung,128.0,108.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1636,APPLE IPHONE 12 MINI,55999,Apple,256.0,12.0,,Premium Phone,Flagship,0.5,0
+SKU1637,INFINIX NOTE 12 TURBO,14999,Infinix,128.0,,,Budget Phone,Value,0.5,0
+SKU1638,REALME 9 PRO+ 5G,24999,Realme,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1639,INFINIX NOTE 12 TURBO,14999,Infinix,128.0,,,Budget Phone,Value,0.5,0
+SKU1640,SAMSUNG GALAXY F12,10499,Samsung,64.0,48.0,,Budget Phone,Value,0.6,0
+SKU1641,TECNO SPARK 8C,8140,Tecno,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1642,TECNO POVA NEO,10247,Tecno,128.0,13.0,,Budget Phone,Value,0.5,0
+SKU1643,TECNO SPARK 8C,8799,Tecno,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1644,TECNO POVA NEO,10790,Tecno,128.0,13.0,,Budget Phone,Value,0.5,0
+SKU1645,REALME C25S,11999,Realme,128.0,13.0,,Budget Phone,Value,0.5,0
+SKU1646,SAMSUNG GALAXY A04E,11499,Samsung,128.0,13.0,,Budget Phone,Value,0.6,0
+SKU1647,TECNO SPARK 8 PRO,9798,Tecno,64.0,48.0,,Budget Phone,Value,0.5,0
+SKU1648,REALME 9I,15999,Realme,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1649,LAVA Z2C,7499,Lava,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1650,REALME 8 5G,16499,Realme,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1651,VIVO Y15S,9850,Vivo,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1652,REDMI A1,6350,Xiaomi,32.0,5.0,,Budget Phone,Value,0.5,0
+SKU1653,POCO M4 PRO,16499,Xiaomi,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1654,REALME GT 2,38999,Realme,256.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1655,REDMI NOTE 10T 5G,12999,Xiaomi,64.0,48.0,,Budget Phone,Value,0.5,0
+SKU1656,SAMSUNG GALAXY M13,10670,Samsung,64.0,50.0,,Budget Phone,Value,0.6,0
+SKU1657,XIAOMI 11LITE NE,23579,Xiaomi,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1658,REALME NARZO 50 5G,15380,Realme,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1659,INFINIX SMART HD 2021,6499,Infinix,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1660,OPPO A54,13990,Oppo,128.0,13.0,,Budget Phone,Value,0.5,0
+SKU1661,OPPO A54,14990,Oppo,128.0,13.0,,Budget Phone,Value,0.5,0
+SKU1662,SAMSUNG GALAXY A33,27499,Samsung,128.0,48.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1663,LAVA BEU,5960,Lava,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1664,MARQ BY FLIPKART M3 SMART,5499,Marq,,13.0,,Budget Phone,Value,0.5,0
+SKU1665,APPLE IPHONE 13 PRO,122999,Apple,512.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1666,INFINIX NOTE 11S,13999,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1667,INFINIX NOTE 11S,13999,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1668,VIVO Y16,10799,Vivo,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1669,OPPO A77,15999,Oppo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1670,OPPO A77,15999,Oppo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1671,INFINIX NOTE 11,14499,Infinix,128.0,,,Budget Phone,Value,0.5,0
+SKU1672,INFINIX NOTE 11,14499,Infinix,128.0,,,Budget Phone,Value,0.5,0
+SKU1673,INFINIX NOTE 11,14499,Infinix,128.0,,,Budget Phone,Value,0.5,0
+SKU1674,POCO M4 PRO,14999,Xiaomi,64.0,64.0,,Budget Phone,Value,0.5,0
+SKU1675,REALME 6 PRO,17999,Realme,64.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1676,ITEL A27,5169,Itel,32.0,2.0,,Budget Phone,Value,0.5,0
+SKU1677,SAMSUNG GALAXY A33,25999,Samsung,128.0,48.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1678,VIVO Y16,10699,Vivo,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1679,XIAOMI 11LITE NE,21990,Xiaomi,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1680,REDMI NOTE 10T 5G,12788,Xiaomi,64.0,48.0,,Budget Phone,Value,0.5,0
+SKU1681,SAMSUNG GALAXY M32,12090,Samsung,64.0,64.0,,Budget Phone,Value,0.6,0
+SKU1682,SAMSUNG GALAXY M13,10499,Samsung,64.0,50.0,,Budget Phone,Value,0.6,0
+SKU1683,VIVO V25 5G,28989,Vivo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1684,SAMSUNG GALAXY F42 5G,22999,Samsung,128.0,64.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1685,VIVO Y15C,9949,Vivo,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1686,OPPO A31,14180,Oppo,128.0,12.0,,Budget Phone,Value,0.5,0
+SKU1687,REDMI NOTE 11 PRO,17490,Xiaomi,128.0,108.0,,Mid-Range Phone,Value,0.4,1
+SKU1688,POCO M3 PRO 5G,17999,Xiaomi,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1689,REDMI NOTE 11 PRO,20499,Xiaomi,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1690,SAMSUNG GALAXY S20 FE 5G,31390,Samsung,128.0,32.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1691,SAMSUNG GALAXY A13,15999,Samsung,128.0,50.0,,Mid-Range Phone,Value,0.5,0
+SKU1692,OPPO A16E,11400,Oppo,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1693,OPPO A16E,11400,Oppo,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1694,TECNO SPARK 8P,9239,Tecno,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1695,OPPO A74 5G,17089,Oppo,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1696,INFINIX HOT 11 2022,9999,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1697,APPLE IPHONE 13,87999,Apple,512.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1698,REDMI 9 ACTIV,8981,Xiaomi,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1699,OPPO F21S PRO 5G,24990,Oppo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1700,POCO F1,21999,Xiaomi,64.0,12.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1701,OPPO A 78 5G,19595,Oppo,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1702,APPLE IPHONE 14 PRO,122999,Apple,128.0,48.0,,Premium Phone,Flagship,0.6,0
+SKU1703,MOTOROLA G51 5G,12999,Motorola,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1704,MOTOROLA EDGE 20 FUSION 5G,18999,Motorola,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1705,REALME NARZO 30 5G,16999,Realme,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1706,REALME GT NEO 3,38999,Realme,256.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1707,SAMSUNG GALAXY S20 FE 5G,29990,Samsung,128.0,12.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1708,VIVO Y01A,7999,Vivo,32.0,8.0,,Budget Phone,Value,0.5,0
+SKU1709,VIVO X80,54999,Vivo,128.0,50.0,,Premium Phone,Mid-Range,0.4,1
+SKU1710,REDMI GO,5999,Xiaomi,8.0,8.0,,Budget Phone,Value,0.5,0
+SKU1711,REDMI K50I,26480,Xiaomi,256.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1712,SAMSUNG GALAXY A04S,12340,Samsung,64.0,50.0,,Budget Phone,Value,0.6,0
+SKU1713,TECNO SPARK GO 2021,7689,Tecno,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1714,REDMI NOTE 11 PRO,18990,Xiaomi,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1715,REALME 9 PRO+ 5G,28999,Realme,256.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1716,REALME 9I,14999,Realme,128.0,50.0,,Budget Phone,Value,0.5,0
+SKU1717,REALME 9 PRO+ 5G,28999,Realme,256.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1718,REALME C11,8999,Realme,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1719,APPLE IPHONE 12,66999,Apple,256.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1720,LAVA Z2,7999,Lava,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1721,POCO M4 PRO 5G,14999,Xiaomi,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1722,TECNO SPARK 8C,9135,Tecno,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1723,REDMI NOTE 7S,13999,Xiaomi,64.0,48.0,,Budget Phone,Value,0.5,0
+SKU1724,OPPO A55,14499,Oppo,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1725,APPLE IPHONE 14 PLUS,110999,Apple,512.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1726,VIVO Y33T,17989,Vivo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1727,REALME 8,15999,Realme,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1728,INFINIX ZERO 5G,19999,Infinix,128.0,,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1729,SAMSUNG GALAXY S23 PLUS 5G,94999,Samsung,256.0,50.0,,Premium Phone,Flagship,0.6,0
+SKU1730,SAMSUNG GALAXY F41,14499,Samsung,128.0,64.0,,Budget Phone,Value,0.6,0
+SKU1731,OPPO A78 5G,19428,Oppo,128.0,13.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1732,APPLE IPHONE 12,66999,Apple,256.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1733,REDMI NOTE 11 PRO PLUS 5G,28999,Xiaomi,256.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1734,REALME NARZO 30,15499,Realme,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1735,REALME GT NEO 3T,29999,Realme,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1736,REALME GT NEO 3T,31999,Realme,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1737,IQOO NEO 6 5G,34439,Iqoo,256.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1738,REALME GT NEO 3T,33999,Realme,256.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1739,I KALL 401 PRO DARK BLUE,6499,I Kall,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1740,REALME GT NEO 3T,33999,Realme,256.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1741,REALME GT NEO 3T,33999,Realme,256.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1742,REALME GT NEO 3T,29999,Realme,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1743,REALME GT NEO 3T,29999,Realme,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1744,ITEL A27,5175,Itel,32.0,2.0,,Budget Phone,Value,0.5,0
+SKU1745,ITEL A27,5149,Itel,32.0,2.0,,Budget Phone,Value,0.5,0
+SKU1746,OPPO F21SPRO,20880,Oppo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1747,POCO M2 PRO,19999,Xiaomi,128.0,48.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1748,SAMSUNG GALAXY A23,19990,Samsung,128.0,50.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1749,MICROMAX BHARAT 2 PLUS,3599,Micromax,8.0,5.0,,Budget Phone,Value,0.5,0
+SKU1750,MOTOROLA EDGE 30 ULTRA,54999,Motorola,128.0,200.0,,Premium Phone,Mid-Range,0.4,1
+SKU1751,REDMI 6,8999,Xiaomi,32.0,12.0,,Budget Phone,Value,0.5,0
+SKU1752,SAMSUNG GALAXY S23 PLUS 5G,94999,Samsung,256.0,50.0,,Premium Phone,Flagship,0.6,0
+SKU1753,REALME 9 PRO+ 5G,26999,Realme,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1754,SAMSUNG GALAXY F12,11499,Samsung,128.0,48.0,,Budget Phone,Value,0.6,0
+SKU1755,REALME 3I,10499,Realme,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1756,POCO M2 RELOADED,11999,Xiaomi,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1757,INFINIX HOT 11 2022,9999,Infinix,64.0,,,Budget Phone,Value,0.5,0
+SKU1758,IQOO NEO 6 5G,29999,Iqoo,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1759,REALME C15,11999,Realme,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1760,MOTO C PLUS,6999,Motorola,16.0,8.0,,Budget Phone,Value,0.5,0
+SKU1761,MOTO C PLUS,6999,Motorola,16.0,8.0,,Budget Phone,Value,0.5,0
+SKU1762,APPLE IPHONE 14 PLUS,110999,Apple,512.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1763,REDMI NOTE 10S,16499,Xiaomi,128.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1764,APPLE IPHONE 14 PRO,132999,Apple,256.0,48.0,,Premium Phone,Flagship,0.6,0
+SKU1765,REDMI 10 PRIME,11180,Xiaomi,64.0,8.0,,Budget Phone,Value,0.5,0
+SKU1766,XIAOMI 11LITE NE,22990,Xiaomi,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1767,REDMI NOTE 11 PRO PLUS 5G,23700,Xiaomi,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1768,APPLE IPHONE 12 MINI,55999,Apple,256.0,12.0,,Premium Phone,Flagship,0.5,0
+SKU1769,REALME GT NEO 3,36999,Realme,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1770,TECNO SPARK 9,8549,Tecno,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1771,SAMSUNG GALAXY S23 ULTRA 5G,124999,Samsung,256.0,200.0,,Premium Phone,Flagship,0.6,0
+SKU1772,REDMI 11 PRIME,11463,Xiaomi,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1773,OPPO RENO8 PRO 5G,45999,Oppo,256.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1774,INFINIX HOT 11S,10999,Infinix,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1775,SAMSUNG GALAXY A53,31999,Samsung,128.0,64.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1776,APPLE IPHONE 14,101999,Apple,512.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1777,OPPO A17K,9370,Oppo,64.0,8.0,,Budget Phone,Value,0.5,0
+SKU1778,ONEPLUS 10R 5G,37599,Oneplus,256.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1779,OPPO A15S,10285,Oppo,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1780,SAMSUNG GALAXY A04,12999,Samsung,128.0,50.0,,Budget Phone,Value,0.6,0
+SKU1781,REDMI NOTE 9,14819,Xiaomi,128.0,48.0,,Budget Phone,Value,0.5,0
+SKU1782,POCO X2,20999,Xiaomi,256.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1783,SAMSUNG GALAXY A13,15999,Samsung,128.0,50.0,,Mid-Range Phone,Value,0.5,0
+SKU1784,OPPO A74 5G BLACK,17397,Oppo,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1785,I KALL Z20 PRO,7999,I Kall,64.0,8.0,,Budget Phone,Value,0.5,0
+SKU1786,MI 11X PRO 5G,34999,Xiaomi,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1787,REDMI NOTE 9 PRO,14450,Xiaomi,64.0,48.0,,Budget Phone,Value,0.5,0
+SKU1788,APPLE IPHONE 12 MINI,55999,Apple,256.0,12.0,,Premium Phone,Flagship,0.5,0
+SKU1789,APPLE IPHONE 14 PRO,132999,Apple,256.0,48.0,,Premium Phone,Flagship,0.6,0
+SKU1790,OPPO A96,17999,Oppo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1791,SAMSUNG GALAXY F23 5G,15990,Samsung,128.0,50.0,,Mid-Range Phone,Value,0.5,0
+SKU1792,REDMI 8,10749,Xiaomi,64.0,12.0,,Budget Phone,Value,0.5,0
+SKU1793,IQOO 9T 5G,49499,Iqoo,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1794,INFINIX HOT 11S,10999,Infinix,64.0,50.0,,Budget Phone,Value,0.5,0
+SKU1795,SAMSUNG GALAXY Z FLIP3 5G,69999,Samsung,128.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1796,REDMI 9 ACTIV,11499,Xiaomi,128.0,13.0,,Budget Phone,Value,0.5,0
+SKU1797,APPLE IPHONE 14 PRO MAX,127999,Apple,128.0,48.0,,Premium Phone,Flagship,0.6,0
+SKU1798,REALME X50 PRO,47999,Realme,256.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1799,REALME X50 PRO,41999,Realme,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1800,NOKIA C21 PLUS,10499,Nokia,64.0,13.0,,Budget Phone,Value,0.5,0
+SKU1801,IQOO 9T 5G,49499,Iqoo,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1802,APPLE IPHONE 12,66999,Apple,256.0,12.0,,Premium Phone,Flagship,0.6,0
+SKU1803,SAMSUNG GALAXY S22 PLUS 5G,69999,Samsung,128.0,50.0,,Premium Phone,Flagship,0.6,0
+SKU1804,VIVO V25 5G,31999,Vivo,256.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1805,MI 11 LITE,23999,Xiaomi,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1806,REDMI NOTE 10S,12999,Xiaomi,64.0,64.0,,Budget Phone,Value,0.5,0
+SKU1807,SAMSUNG GALAXY A03,11499,Samsung,64.0,48.0,,Budget Phone,Value,0.6,0
+SKU1808,XIAOMI 11I 5G,24999,Xiaomi,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1809,ITEL A23 PRO,4199,Itel,8.0,2.0,,Budget Phone,Value,0.5,0
+SKU1810,ITEL A25,4889,Itel,16.0,5.0,,Budget Phone,Value,0.5,0
+SKU1811,XIAOMI 12 PRO 5G,46990,Xiaomi,256.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1812,REDMI NOTE 5 PRO,14999,Xiaomi,64.0,12.0,,Budget Phone,Value,0.5,0
+SKU1813,REDMI 8A DUAL,7499,Xiaomi,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1814,POCO C3,8490,Xiaomi,32.0,13.0,,Budget Phone,Value,0.5,0
+SKU1815,OPPO A54,17800,Oppo,128.0,13.0,,Mid-Range Phone,Value,0.4,1
+SKU1816,SAMSUNG GALAXY S20 FE,50010,Samsung,128.0,12.0,,Premium Phone,Flagship,0.5,0
+SKU1817,SAMSUNG GALAXY A04,12999,Samsung,128.0,50.0,,Budget Phone,Value,0.6,0
+SKU1818,SAMSUNG GALAXY A33,27699,Samsung,128.0,48.0,,Mid-Range Phone,Mid-Range,0.5,0
+SKU1819,APPLE IPHONE 13,87999,Apple,,12.0,,Premium Phone,Flagship,0.6,0
+SKU1820,ITEL VISION3 TURBO,7100,Itel,64.0,8.0,,Budget Phone,Value,0.5,0
+SKU1821,MI 10T,37999,Xiaomi,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1822,REALME NARZO 30 5G,16999,Realme,128.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1823,OPPO A96,17999,Oppo,128.0,50.0,,Mid-Range Phone,Value,0.4,1
+SKU1824,REALME GT NEO 3,36999,Realme,128.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1825,XIAOMI 12 PRO 5G,47490,Xiaomi,256.0,50.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1826,XIAOMI 11T PRO 5G HYPERPHONE,33500,Xiaomi,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1827,REDMI NOTE 10 PRO MAX,20390,Xiaomi,128.0,108.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1828,POCO M2 PRO,17999,Xiaomi,64.0,48.0,,Mid-Range Phone,Value,0.4,1
+SKU1829,TECNO SPARK 7,8490,Tecno,32.0,16.0,,Budget Phone,Value,0.5,0
+SKU1830,POCO X2,17999,Xiaomi,64.0,64.0,,Mid-Range Phone,Value,0.4,1
+SKU1831,REALME GT NEO 2,35999,Realme,256.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1832,REALME GT NEO 2,35999,Realme,256.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1833,REALME GT NEO 2,31999,Realme,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1834,REALME X50 PRO,41999,Realme,128.0,64.0,,Mid-Range Phone,Mid-Range,0.4,1
+SKU1835,POCO M2 PRO,17999,Xiaomi,64.0,48.0,,Mid-Range Phone,Value,0.4,1
